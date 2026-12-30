@@ -19,7 +19,7 @@ from scipy.sparse.csgraph import minimum_spanning_tree
 from scipy.optimize import milp, LinearConstraint, Bounds
 
 PN_TARGET = 0.74      # share of people within 1 km of track we want
-DET_TARGET = 1.36     # mean network/straight distance over peak pairs
+DET_TARGET = 1.38
 RADIUS = 3.0          # longest coverage segment (km)
 STEP = 0.25           # sampling step along a segment (km)
 
